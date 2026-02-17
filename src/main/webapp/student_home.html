@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Home page</title>
+<style>
+
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body styles */
+body {
+  background-image: url("Image/photo10.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+  padding-top: 80px; /* space for fixed header */
+  padding-bottom: 60px; /* space for fixed footer */
+}
+
+/* Header styles */
+header.main-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #002B5B;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 80px;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  margin-left: 30px;
+  font-weight: 600;
+  transition: opacity 0.3s ease, color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #D4AF37;
+  opacity: 0.7;
+}
+
+.login {
+  background-color: #e60000;
+  padding: 6px 12px;
+  border-radius: 4px;
+}
+
+
+
+/* Footer styles */
+footer.main-footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #002B5B;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+  font-size: 0.9rem;
+  z-index: 500;
+}
+
+footer.main-footer a {
+  color: #ffd700;
+  text-decoration: none;
+}
+
+footer.main-footer a:hover {
+  text-decoration: underline;
+}
+
+
+
+</style>
+
+
+
+
+</head>
+<body>
+<!-- Header -->
+  <header class="main-header">
+    <div class="logo">OD Management System</div>
+    <nav class="nav-links">
+       <a href="student_home.jsp">Apply_OD</a>
+      <a href="StudentEntriesServlet">View_Entry</a>
+      <a href="student_home">Settings</a>
+      <a href="LogoutServlet" class="login">Logout</a>
+    </nav>
+  </header>
+  
+  <main>
+
+  </main>
+  
+  
+   <!-- Footer -->
+  <footer class="main-footer">
+    <p>&copy; 2025 OD Management System. All rights reserved.</p>
+    <p>Contact: <a href="mailto:help.softveda@gmail.com">help.softveda@gmail.com</a></p>
+  </footer>
+
+</body>
+</html>
